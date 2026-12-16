@@ -1,16 +1,153 @@
-## Hi there 👋
 
-<!--
-**Suryansh41825/Suryansh41825** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:9333EA&height=220&section=header&text=Suryansh%20Chaudhary&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20Software%20Engineer&descSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Suryansh Chaudhary Header"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=45&lines=Building+Scalable+Web+Applications;Exploring+AI+%26+Intelligent+Systems;Turning+Ideas+Into+Working+Software;Always+Learning+Always+Building" alt="Typing Introduction"/>
+
+<br/><br/>
+
+<a href="https://github.com/Suryansh41825">
+<img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/suryansh41/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+<a href="mailto:suryanshchaudhary977@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hey! I'm **Suryansh Chaudhary**, an engineering student at **IIIT Una**, passionate about building software, exploring emerging technologies and solving real-world problems.
+
+- 🎓 Engineering student at IIIT Una.
+- 💻 Interested in Full-Stack Development and Software Engineering.
+- 🚀 Building web applications and practical software solutions.
+- 🤖 Exploring Generative AI, LLMs and intelligent applications.
+- 🧠 Strengthening my problem-solving and development skills.
+- 🌱 Always learning, experimenting and building something new.
+
+---
+
+## 🎯 Development Focus
+
+### 🌐 Full-Stack Development
+
+Building responsive web applications with modern frontend and backend technologies, REST APIs and database integration.
+
+### 🤖 AI & Generative AI
+
+Exploring LLMs, AI-powered applications, multimodal APIs, computer vision and intelligent automation.
+
+### ⚙️ Software Engineering
+
+Developing modular applications with a focus on object-oriented programming, clean code, software architecture and maintainability.
+
+### 🧠 Problem Solving
+
+Strengthening algorithmic thinking and analytical skills through Data Structures and Algorithms.
+
+---
+
+## 🛠️ Tech Stack
+
+### ⚡ Programming Languages
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css" alt="Programming Languages"/>
+</div>
+
+### ⚛️ Frameworks & Libraries
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express" alt="Frameworks and Libraries"/>
+</div>
+
+### 🗄️ Databases
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,sqlite" alt="Databases"/>
+</div>
+
+### 🤖 AI & Computer Vision
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV"/>
+</div>
+
+**Additional Technologies Used Across Projects:**
+
+- **Python Ecosystem:** Streamlit, CustomTkinter, NumPy, Pillow.
+- **AI APIs:** OpenRouter, Google Gemini.
+- **Computer Vision:** OpenCV, Tesseract OCR.
+- **Backend:** REST APIs, JWT, bcryptjs, Razorpay SDK.
+- **Libraries:** Axios, HTTPX, SpeechRecognition, pyttsx3.
+
+### 🔧 Developer Tools & Platforms
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Developer Tools"/>
+</div>
+
+**Deployment Platforms:** Vercel | Render
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Suryansh41825&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub Statistics"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suryansh41825&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=Suryansh41825&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://gitshine.com/graph?username=Suryansh41825&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Suryansh41825">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+
+<a href="https://www.linkedin.com/in/suryansh41/">
+<img src="https://img.shields.io/badge/LinkedIn-Lets_Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:suryanshchaudhary977@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+</a>
+
+<br/><br/>
+
+### Building Today. Innovating Tomorrow. 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:9333EA&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>
