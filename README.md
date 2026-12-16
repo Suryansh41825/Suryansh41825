@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:9333EA&height=220&section=header&text=Suryansh%20Chaudhary&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20Software%20Engineer&descSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Suryansh Chaudhary Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:9333EA&height=220&section=header&text=Suryansh%20Chaudhary&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Beyond%20Code%20%7C%20Building%20What%27s%20Next&descSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Suryansh Chaudhary Header"/>
+
+</div>
 
 <br/>
 
