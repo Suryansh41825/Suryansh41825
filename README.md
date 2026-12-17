@@ -29,7 +29,7 @@
 
 Hey! I'm **Suryansh Chaudhary**, an engineering student at **IIIT Una**, passionate about building software, exploring emerging technologies and solving real-world problems.
 
-- 🎓 Engineering student at IIIT Una.
+- 🎓 Engineering student at IIIT Una [2024-2028]
 - 💻 Interested in Full-Stack Development and Software Engineering.
 - 🚀 Building web applications and practical software solutions.
 - 🤖 Exploring Generative AI, LLMs and intelligent applications.
