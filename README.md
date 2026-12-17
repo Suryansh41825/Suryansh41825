@@ -6,11 +6,11 @@
 </div>
 
 <br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=45&lines=Building+Scalable+Web+Applications;Exploring+AI+%26+Intelligent+Systems;Turning+Ideas+Into+Working+Software;Always+Learning+Always+Building" alt="Typing Introduction"/>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BFF8&center=true&vCenter=true&width=650&height=45&lines=Building+Scalable+Web+Applications;Exploring+AI+%26+Intelligent+Systems;Turning+Ideas+Into+Working+Software;Always+Learning+Always+Building" alt="Typing Introduction"/>
 
 <br/><br/>
-
+<div align="center">
 <a href="https://github.com/Suryansh41825">
 <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
