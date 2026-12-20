@@ -1,29 +1,34 @@
-
+```html
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:7B2FF7&height=220&section=header&text=Suryansh%20Chaudhary&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Beyond%20Code%20%7C%20Building%20What%27s%20Next&descSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Suryansh Chaudhary Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11998E,50:38D878,100:A8FF78&height=220&section=header&text=Suryansh%20Chaudhary&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Beyond%20Code%20%7C%20Building%20What%27s%20Next&descSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Suryansh Chaudhary Header"/>
 
 </div>
 
 <br/>
+
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BFF8&center=true&vCenter=true&width=650&height=45&lines=Building+Scalable+Web+Applications;Exploring+AI+%26+Intelligent+Systems;Turning+Ideas+Into+Working+Software;Always+Learning+Always+Building" alt="Typing Introduction"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=A8FF78&center=true&vCenter=true&width=650&height=45&lines=Building+Scalable+Web+Applications;Exploring+AI+%26+Intelligent+Systems;Turning+Ideas+Into+Working+Software;Always+Learning+Always+Building" alt="Typing Introduction"/>
 
 <br/><br/>
-<div align="center">
+
 <a href="https://github.com/Suryansh41825">
-<img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-11998E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 <a href="https://www.linkedin.com/in/suryansh41/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-38D878?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
 <a href="mailto:suryanshchaudhary977@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+<img src="https://img.shields.io/badge/Gmail-Contact-A8FF78?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
 </a>
 
 </div>
 
 ---
+```
 
 ## 👨‍💻 About Me
 
