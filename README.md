@@ -121,17 +121,19 @@ Strengthening algorithmic thinking and analytical skills through Data Structures
 
 </div>
 
----
+
 
 ## 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://gitshine.com/graph?username=Suryansh41825&theme=dark&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Suryansh41825&bg_color=ffffff&color=087F5B&line=11998E&point=064E3B&area=true&area_color=A8FF78&title_color=064E3B&hide_border=true&custom_title=Suryansh%20Chaudhary's%20Contribution%20Graph" width="100%" alt="Suryansh Contribution Graph"/>
 
 </div>
 
 ---
+
+
 
 ## 🌐 Connect With Me
 
