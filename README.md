@@ -36,7 +36,7 @@ Hey! I'm **Suryansh Chaudhary**, an engineering student at **IIIT Una**, passion
 - 💻 Interested in Full-Stack Development and Software Engineering.
 - 🚀 Building web applications and practical software solutions.
 - 🤖 Exploring Generative AI, LLMs and intelligent applications.
-- 🧠 Strengthening my problem-solving and development skills.
+- 🧠 Strengthening my problem-solving through coding platforms like Leetcode,CodeChef,etc.
 - 🌱 Always learning, experimenting and building something new.
 
 ---
